@@ -197,7 +197,7 @@ max-width: 1200px;
     font-size: 2rem;
 }
 
-.Contact {
+.contact {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -206,7 +206,7 @@ max-width: 1200px;
 }
 
 
-.Contact h3, .Contact a {
+.contact h3, .contact a {
     color: #eeeeee;
     text-decoration: none;
 }
